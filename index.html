@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&M Stock Analysis Hub</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        p {
+            color: #7f8c8d;
+            margin-bottom: 25px;
+        }
+        .widget-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .widget-list li {
+            margin-bottom: 15px;
+        }
+        .widget-list a {
+            display: block;
+            padding: 16px;
+            background-color: #2980b9;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+        .widget-list a:hover {
+            background-color: #1a5276;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>M&M Analysis Widgets</h1>
+    <p>Select a module to view the latest data</p>
+    
+    <ul class="widget-list">
+        <li><a href="TA.html">Technical Analysis (TA)</a></li>
+        <li><a href="SWOT.html">SWOT Analysis</a></li>
+        <li><a href="checklist.html">Investment Checklist</a></li>
+    </ul>
+</div>
+
+</body>
+</html>
